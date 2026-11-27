@@ -4,7 +4,6 @@
     "email": "rimiikarashi@gmail.com"
   },
   "records": {
-    "CNAME": "discord-render-zlh2.onrender.com"
-  },
-  "proxied": false
+    "TXT": "railway-verify=d9af4b66791c37ee7fa5860d05500152373cc0a98c6e90464bd6c18bb996cf76"
+  }
 }
